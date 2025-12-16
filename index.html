@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - My Hobbies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h1 class="logo rainbow-text">MY HOBBIES</h1>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="resource.html">Resource</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h2 class="hero-title rainbow-text">Welcome to My Hobby World</h2>
+        <p class="hero-subtitle">Explore hobbies, pictures, and ways to connect!</p>
+        <a href="hobby.html" class="hero-btn">Discover Hobbies</a>
+    </div>
+</section>
+
+<!-- ABOUT ME SECTION -->
+<section class="section">
+    <h2 class="section-title rainbow-text">About Me</h2>
+    <p class="section-text">Hi! I love exploring different hobbies, from photography to drawing and gardening. My hobbies let me express creativity and enjoy every moment.</p>
+</section>
+
+<!-- FEATURED HOBBIES -->
+<section class="section">
+    <h2 class="section-title rainbow-text">Featured Hobbies</h2>
+    <div class="style-grid">
+
+        <div class="style-item rainbow-border">
+            <h3>Dancing</h3>
+            <p>Moving to the beat feels like slipping into another world,
+                where every step, turn, and sway lets you express what you can’t put into words.
+                It’s a moment to feel free, confident, and completely in sync with the music.</p>
+            <a href="https://youtu.be/u5IhtyOsEzE?si=Bi4fdvHhwWSrcarf" class="link" target="_blank">Learn more →</a>
+        </div>
+
+        <div class="style-item rainbow-border">
+            <h3>Singing</h3>
+            <p>Using your voice to shape emotions, whether you’re hitting strong notes or quietly singing to yourself.
+                It’s a way to release stress, build confidence, and connect with feelings that only music can reach.</p>
+            <a href="https://youtu.be/txtKTTb3U8g?si=nAIK5WNXdo8hqZLo" class="link" target="_blank">Learn more →</a>
+        </div>
+
+        <div class="style-item rainbow-border">
+            <h3>Learning</h3>
+            <p>Discovering new ideas that expand your perspective and spark curiosity.
+                Whether it’s a skill, a fact, or a whole new topic,
+                learning feels like opening doors to different worlds and constantly growing.</p>
+            <a href="https://youtu.be/uYEW8BeJ0zY?si=3MXw1WZIyN7FrkRZ" class="link" target="_blank">Learn more →</a>
+        </div>
+
+        <div class="style-item rainbow-border">
+            <h3>Chairball</h3>
+            <p>A fast-paced, high-energy sport that blends teamwork, focus, and quick thinking.
+                Every pass, throw, and point brings a rush of excitement, making the game both competitive and fun.</p>
+            <a href="https://youtu.be/sB3qaHvvTMM?si=zQdB46Ax2yYBFwK1" class="link" target="_blank">Learn more →</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MINI GALLERY -->
+<section class="section">
+    <h2 class="section-title rainbow-text">Mini Gallery</h2>
+    <div class="gallery">
+        <div class="glass-card"><img src="a.jpg" alt="Gallery 1"></div>
+        <div class="glass-card"><img src="f.jpg" alt="Gallery 2"></div>
+        <div class="glass-card"><img src="h.jpg" alt="Gallery 3"></div>
+        <div class="glass-card"><img src="l.jpg" alt="Gallery 4"></div>
+    </div>
+    <a href="gallery.html" class="hero-btn" style="margin-top:20px; display:inline-block;">View Full Gallery</a>
+</section>
+
+<!-- TESTIMONIAL / FUN QUOTE -->
+<section class="section cta">
+    <h2 class="section-title rainbow-text">Fun Quote</h2>
+    <p>"Hobbies are the key to happiness — they color our lives with joy!"</p
+        >
+</section>
+
+<!-- POPUP MODAL -->
+<div id="myModal" class="modal">
+    <div class="modal-content">
+        <h2>Welcome!</h2>
+        <p>Check out my hobbies, gallery, and contact page. Have fun exploring!</p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script>
+    // Show modal 2 seconds after page load
+    window.onload = function() {
+        setTimeout(function() {
+            document.getElementById('myModal').style.display = 'block';
+        }, 2000);
+    };
+    
+    // Close modal when clicking close button
+    function closeModal() {
+        document.getElementById('myModal').style.display = 'none';
+    }
+
+    // Close modal if clicking outside modal content
+    window.onclick = function(event) {
+        let modal = document.getElementById('myModal');
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+</script>
+
+<footer>
+    <p>&copy; 2025 My Hobbies — Explore & Enjoy.</p>
+</footer>
+
+</body>
+</html>

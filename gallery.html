@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - My Hobbies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* MODAL GLASS STYLE */
+        .modal-text {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.7);
+            padding-top: 40px;
+            text-align: center;
+        }
+
+        .modal-text-content {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(15px);
+            border: 4px solid;
+            border-image: linear-gradient(45deg, #ff66c4, #6a5af9, #4adede, #ff914d, #ffde59) 1;
+            margin: auto;
+            padding: 30px 25px;
+            border-radius: 25px;
+            max-width: 850px;
+            color: #fff;
+            font-size: 1.15rem;
+            line-height: 1.7;
+            text-align: left;
+            max-height: 75vh;
+            overflow-y: auto;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .modal-text img {
+            max-width: 450px;
+            width: 90%;
+            border-radius: 20px;
+            display: block;
+            margin: 0 auto 25px auto;
+            border: 3px solid rgba(255,255,255,0.3);
+        }
+
+        .close-text {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: #fff;
+            font-size: 45px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .close-text:hover {
+            color: #ff66c4;
+            transform: scale(1.2);
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h1 class="logo rainbow-text">MY HOBBIES</h1>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="resource.html">Resource</a></li>
+
+    </ul>
+</nav>
+
+<!-- GALLERY SECTION -->
+<section class="section">
+    <h2 class="section-title rainbow-text">Gallery</h2>
+    <p class="section-text">A collection of images from my hobbies and adventures.</p>
+
+    <div class="modern-gallery">
+
+        <div class="gallery-item tall">
+            <img src="f.jpg" alt="" data-caption="Dancing moments" data-text="I love dancing because it helps me express myself and feel free. I practice various styles like hip-hop, contemporary, and jazz. Dancing gives me energy and happiness every day. Dancing on stage fills me with adrenaline and allows me to connect with my audience. The art of movement is my favorite way to release emotions and creativity.">
+            <p class="caption">Dancing moments</p>
+        </div>
+
+        <div class="gallery-item wide">
+            <img src="h.jpg" alt="" data-caption="Singing vibes" data-text="Singing is my way to relax and connect with emotions. I enjoy performing songs from musicals and pop genres, experimenting with different vocal styles, and improving my voice daily. Singing helps me boost confidence and allows me to tell a story through music. Performing live is always a thrill and teaches me stage presence and expression.">
+            <p class="caption">Singing vibes</p>
+        </div>
+
+        <div class="gallery-item small">
+            <img src="b.jpg" alt="" data-caption="Chairball fun" data-text="Playing chairball is exciting and helps me stay active. I love teamwork and strategizing with my friends to win matches. The game improves my reflexes and coordination. Every match is full of laughter, learning, and competition, making it one of my favorite group activities.">
+            <p class="caption">Chairball fun</p>
+        </div>
+
+        <div class="gallery-item medium">
+            <img src="k.jpg" alt="" data-caption="Learning time" data-text="Learning new things is my passion. I enjoy reading books, taking online courses, and exploring creative hobbies. It keeps my mind sharp and curious. Every day, I try to challenge myself with new topics, from science to arts, and document my progress. Learning is a journey that fuels my imagination.">
+            <p class="caption">Learning time</p>
+        </div>
+
+        <div class="gallery-item tall">
+            <img src="g.jpg" alt="" data-caption="My favorite dance style" data-text="Contemporary dance is my favorite. I love the emotion and expression it brings. Performing on stage is thrilling and fulfilling. I often practice alone or with friends to perfect each move. Dancing allows me to connect with music and express feelings words cannot describe.">
+            <p class="caption">My favorite dance style</p>
+        </div>
+
+        <div class="gallery-item wide">
+            <img src="i.jpg" alt="" data-caption="Stage singing moments" data-text="Performing on stage while singing is an incredible experience. I feel confident and connected with the audience. Preparing for stage performances requires practice, patience, and understanding of the song’s emotion. Singing publicly challenges me but also brings immense joy.">
+            <p class="caption">Stage singing moments</p>
+        </div>
+
+        <div class="gallery-item medium">
+            <img src="c.jpg" alt="" data-caption="Teamwork in Chairball" data-text="Chairball teaches me cooperation, focus, and strategy. Playing with my team is always fun and rewarding. Every game is a lesson in patience, communication, and quick thinking. Sharing victories and losses makes the experience unforgettable.">
+            <p class="caption">Teamwork in Chairball</p>
+        </div>
+
+        <div class="gallery-item small">
+            <img src="l.jpg" alt="" data-caption="New hobby exploring" data-text="Exploring new hobbies like painting and crafting helps me discover my creativity and relax after a busy day. Trying different hobbies keeps life exciting and allows me to learn new skills while expressing myself in different ways.">
+            <p class="caption">New hobby exploring</p>
+        </div>
+
+        <div class="gallery-item tall">
+            <img src="a.jpg" alt="" data-caption="1st place" data-text="Winning first place in a dance competition was thrilling. Hard work, practice, and passion truly pay off. The journey to victory taught me discipline, perseverance, and confidence. Achieving my goals motivates me to keep improving.">
+            <p class="caption">1st place</p>
+        </div>
+
+        <div class="gallery-item medium">
+            <img src="e.jpg" alt="" data-caption="A moment to remember" data-text="Capturing special moments in my hobbies reminds me of joy, friendship, and creativity. Photos of these memories help me reflect on personal growth and the fun I had while learning new things or spending time with friends.">
+            <p class="caption">A moment to remember</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TEXT MODAL -->
+<div id="textModal" class="modal-text">
+    <span class="close-text">&times;</span>
+    <img id="modalSmallImg" src="" alt="">
+    <div class="modal-text-content" id="modalTextContent"></div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 My Hobbies — Explore & Enjoy.</p>
+</footer>
+
+<!-- JS FOR TEXT MODAL -->
+<script>
+const textModal = document.getElementById("textModal");
+const modalTextContent = document.getElementById("modalTextContent");
+const modalSmallImg = document.getElementById("modalSmallImg");
+const closeText = document.getElementsByClassName("close-text")[0];
+
+document.querySelectorAll(".gallery-item img").forEach(img => {
+    img.addEventListener("click", () => {
+        textModal.style.display = "block";
+        modalTextContent.innerText = img.getAttribute("data-text");
+        modalSmallImg.src = img.src; // larger image in modal
+    });
+});
+
+closeText.onclick = () => {
+    textModal.style.display = "none";
+};
+
+window.onclick = (e) => {
+    if (e.target === textModal) {
+        textModal.style.display = "none";
+    }
+};
+</script>
+
+</body>
+</html>
